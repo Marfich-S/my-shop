@@ -1,19 +1,21 @@
 <template>
-    <div>
-        <nav>
-            <router-link to = "/admin/products" active-class="active-link">Головна</router-link>
-            <router-link to = "/admin/reviews" active-class="active-link">Відгуки</router-link>
-        </nav>
+  <div>
+    <nav>
+      <router-link to="/admin/products" active-class="active-link">Головна</router-link>
+      <router-link to="/admin/reviews" active-class="active-link">Відгуки</router-link>
+      <router-link to="/login" active-class="active-link">Особистий кабінет</router-link>
+    </nav>
 
-        <main>
-            <router-view />
-        </main>
-    </div>
+    <!-- Контент адміністративної панелі -->
+    <main>
+      <router-view /> <!-- Динамічне завантаження сторінок -->
+    </main>
+  </div>
 </template>
 
 <script>
-export default{
-    name:'AdminDeshboard',
+export default {
+  name: 'AdminDashboard',
 };
 </script>
 
@@ -57,5 +59,4 @@ main {
   padding: 20px;
   margin: 20px;
 }
-
 </style>
